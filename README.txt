@@ -1,0 +1,1 @@
+Upload all files to the repository root. Keep your existing profile.jpg and certificate-01.jpg through certificate-29.jpg in the same root. No background video is required.
